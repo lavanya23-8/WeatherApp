@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App | Welcome</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Welcome Section -->
+  <div class="welcome" id="welcome">
+    <h1> Welcome to WeatherWorld</h1>
+    <p>Get live weather updates in style!</p>
+    <button onclick="showLogin()">Get Started</button>
+  </div>
+
+  <!-- Login Section -->
+  <div class="form-container hidden" id="loginForm">
+    <h2>Login</h2>
+    <input type="text" id="loginUser" placeholder="Username">
+    <input type="password" id="loginPass" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <p>Don’t have an account? <span onclick="showRegister()">Register</span></p>
+  </div>
+
+  <!-- Register Section -->
+  <div class="form-container hidden" id="registerForm">
+    <h2>Register</h2>
+    <input type="text" id="regUser" placeholder="Username">
+    <input type="password" id="regPass" placeholder="Password">
+    <button onclick="register()">Register</button>
+    <p>Already have an account? <span onclick="showLogin()">Login</span></p>
+  </div>
+
+  <!-- App Section -->
+  <div class="app hidden" id="app">
+    <h2>Welcome, <span id="username"></span> </h2>
+    <button onclick="window.location.href='weather.html'">Go to Weather App</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
